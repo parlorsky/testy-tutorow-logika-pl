@@ -1,0 +1,44 @@
+{
+  "1": {
+    "vars": "UZ",
+    "pl": ["Wejście na warsztaty", ["Ula wchodzi na warsztaty", "Ula ma zgodę rodzica"], "Ula wchodzi na warsztaty tylko wtedy, gdy ma zgodę rodzica.", "Jeśli Ula ma zgodę rodzica, to wchodzi na warsztaty."],
+    "en": ["Workshop admission", ["Ula enters the workshop", "Ula has parental consent"], "Ula enters the workshop only if she has parental consent.", "If Ula has parental consent, she enters the workshop."],
+    "premise": ["if", "U", "Z"],
+    "claim": ["if", "Z", "U"]
+  },
+  "2": {
+    "vars": "PK",
+    "pl": ["Dwie kopie biletu", ["Mam wydruk biletu", "Mam kopię biletu w telefonie"], "Mam wydruk biletu lub jego kopię w telefonie.", "Nie mam obu kopii jednocześnie."],
+    "en": ["Two copies of a ticket", ["I have a printed ticket", "I have a copy on my phone"], "I have a printed ticket or a copy on my phone.", "I do not have both copies at once."],
+    "premise": ["or", "P", "K"],
+    "claim": ["not", ["and", "P", "K"]]
+  },
+  "3": {
+    "vars": "AB",
+    "pl": ["Szafki w szatni", ["Szafka A jest zajęta", "Szafka B jest zajęta"], "Nie jest tak, że obie szafki są zajęte.", "Obie szafki są wolne."],
+    "en": ["Two lockers", ["Locker A is occupied", "Locker B is occupied"], "It is not the case that both lockers are occupied.", "Both lockers are free."],
+    "premise": ["not", ["and", "A", "B"]],
+    "claim": ["and", ["not", "A"], ["not", "B"]]
+  },
+  "4": {
+    "vars": "KPD",
+    "pl": ["Szkolna drukarka", ["Karta jest aktywna", "W podajniku jest papier", "Drukarka drukuje"], "Jeśli karta jest aktywna i w podajniku jest papier, to drukarka drukuje.", "Jeśli karta jest aktywna lub w podajniku jest papier, to drukarka drukuje."],
+    "en": ["School printer", ["The card is active", "The tray has paper", "The printer prints"], "If the card is active and the tray has paper, the printer prints.", "If the card is active or the tray has paper, the printer prints."],
+    "premise": ["if", ["and", "K", "P"], "D"],
+    "claim": ["if", ["or", "K", "P"], "D"]
+  },
+  "5": {
+    "vars": "RLO",
+    "pl": ["Otwarte drzwi", ["Pracownik recepcji naciska przycisk", "Lena używa karty", "Drzwi się otwierają"], "Jeśli pracownik recepcji naciska przycisk lub Lena używa karty, to drzwi się otwierają.", "Jeśli drzwi się otwierają, to pracownik recepcji naciska przycisk."],
+    "en": ["Open doors", ["The receptionist presses the button", "Lena uses her card", "The doors open"], "If the receptionist presses the button or Lena uses her card, the doors open.", "If the doors open, the receptionist presses the button."],
+    "premise": ["if", ["or", "R", "L"], "O"],
+    "claim": ["if", "O", "R"]
+  },
+  "6": {
+    "vars": "WM",
+    "pl": ["Wyniki zawodów", ["Wyniki są opublikowane", "Maja dostała wiadomość"], "Jeśli wyniki są opublikowane, to Maja dostała wiadomość.", "Jeśli Maja nie dostała wiadomości, to wyniki nie są opublikowane."],
+    "en": ["Competition results", ["The results have been published", "Maja has received a message"], "If the results have been published, Maja has received a message.", "If Maja has not received a message, the results have not been published."],
+    "premise": ["if", "W", "M"],
+    "claim": ["if", ["not", "M"], ["not", "W"]]
+  }
+}
